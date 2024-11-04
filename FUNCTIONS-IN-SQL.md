@@ -48,7 +48,7 @@ SELECT student_name || ' - ' || department AS name_department FROM college;
 ![13](https://github.com/user-attachments/assets/cac2537f-4596-44ca-afea-101d988541b9)
 
 
-EXPLANATION 
+EXPLANATION   
 COUNT(): Returns the total number of rows that match a condition.
 SUM(): Calculates the total sum of a numeric column. 
 AVG(): Computes the average value of a numeric column. 
