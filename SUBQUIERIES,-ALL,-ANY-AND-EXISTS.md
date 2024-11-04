@@ -9,4 +9,5 @@ Output
 ![19](https://github.com/user-attachments/assets/9e9b104a-c548-4c7d-b69c-2f367fe12e7a)
 
 EXPLANATION
+
 ALL: Requires a match with all values returned by the subquery. ANY: Requires a match with at least one value returned by the subquery. EXISTS: Checks for the existence of any records in the subquery that satisfy the condition.
