@@ -9,7 +9,7 @@ SELECT * FROM em;
 ![Screenshot 2024-11-04 213906](https://github.com/user-attachments/assets/82632bf9-79df-4cb1-9970-8a29d6e0e5cc)
 
 
-EXPLANATION
+EXPLANATION  
 1.PRIMARY KEY: Uniquely identifies each record in a table and cannot contain null values.      
 2.NOT NULL: Ensures that a column cannot have a null value, requiring data entry for that column.   
 3.DEFAULT: Specifies a default value for a column when no value is provided during record insertion.  
