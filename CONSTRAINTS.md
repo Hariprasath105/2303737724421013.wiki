@@ -6,7 +6,7 @@ INSERT INTO em (emp_id,ename, job_desc, salary, pan) VALUES (1,'Hari', 'Manager'
 
 SELECT * FROM em;
 
-![1](https://github.com/user-attachments/assets/1c09783c-e7ef-4683-9c3f-fe6a9f71f0dc)
+![Screenshot 2024-11-04 213906](https://github.com/user-attachments/assets/82632bf9-79df-4cb1-9970-8a29d6e0e5cc)
 
 
 EXPLANATION
