@@ -6,7 +6,7 @@ INSERT INTO students (id, name, gpa) VALUES
 OUTPUT:
 ![2](https://github.com/user-attachments/assets/b85654d6-4b3a-4379-aa8b-7ec7613d485a)
 
-EXPLANATION
-1.CREATE TABLE: Creates a table named students with columns id, name, and gpa.
-2.INSERT INTO: Adds 8 rows of student data with their ID, name, and GPA.
+EXPLANATION  
+1.CREATE TABLE: Creates a table named students with columns id, name, and gpa.  
+2.INSERT INTO: Adds 8 rows of student data with their ID, name, and GPA.  
 3.SELECT * FROM students: Retrieves and displays all records from the students table.
